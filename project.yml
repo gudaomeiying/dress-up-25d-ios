@@ -1,0 +1,25 @@
+name: DressUp25D
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  DressUp25D:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: 换装衣橱
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        NSPhotoLibraryUsageDescription: 选择人物照片和服装图片进行换装，照片只保存在本机。
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.dressup25d
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: NO
