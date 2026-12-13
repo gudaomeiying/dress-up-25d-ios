@@ -31,7 +31,7 @@ enum CutoutService {
             try handler.perform([request])
             guard let result = request.results?.first else { return image }
             let buffer = try result.generateMaskedImage(
-                ofInstances: result.allInstances, from: handler)
+                ofInstances: result.allInstances, from: handler, croppedToInstancesExtent: true)
             let ci = CIImage(cvPixelBuffer: buffer)
             guard let out = context.createCGImage(ci, from: ci.extent) else { return image }
             return UIImage(cgImage: out, scale: image.scale, orientation: .up)
